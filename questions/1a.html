@@ -11,8 +11,17 @@
 
     <script src="https://unpkg.com/supersimpledev/babel.js"></script>
     <script type="text/babel">
+      function App () {
+        return (
+          <>
+            <p>Hello</p>
+            <button>Loging</button>
+            <button>Sign up</button>
+          </>
+        )
+      }
       const container = document.querySelector('.js-container');
-      ReactDOM.createRoot(container).render('Welcome to SuperSimpleDev React Course');
+      ReactDOM.createRoot(container).render(<App/>);
     </script>
   </body>
 </html>

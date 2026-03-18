@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+    <style>
+
+
+        .log{
+             color: white;
+            background-color: rgb(0, 123, 255);
+            border: none;
+            border-radius: 6px;
+            height: 50px;
+            width: 70px;
+            margin-top: 10px;
+            margin-right: 4px;
+        }
+
+        .sign{
+             color: white;
+            background-color: rgb(0, 123, 255);
+            border: none;
+            border-radius: 6px;
+            height: 50px;
+            width: 70px;
+            margin-top: 10px;
+            margin-right: 4px;
+        }
+    
+      .login-input {
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border-width: 1px;
+            width: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+        function App () {
+            const [isshowPass, setIsShowPass] = React.useState(false);
+
+
+            function showText () {
+                setIsShowPass(!isshowPass); 
+            }
+            return (
+                <>
+                    <p>Hello, welcome to my website</p>
+                    <div>
+                        <input className="login-input" placeholder="Email"/>    
+                    </div>
+                    <div>
+                        <input
+                            className = "login-input"
+                            placeholder="Password"
+                            type={isshowPass ? 'text' : 'password'}
+                            /> 
+                        <button
+                            className="show"
+                            onClick = {showText}
+
+                        >
+                            show
+                        </button>
+                    </div>
+                    <button className = "log">Login</button>
+                    <button className="sign">Sign up</button>
+                </>
+            );
+        }
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>
