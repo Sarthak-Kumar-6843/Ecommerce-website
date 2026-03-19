@@ -1,4 +1,4 @@
-import './header.css';
+import { Header } from '../components/Header';
 import './OrderPage.css';
 
 
@@ -6,6 +6,7 @@ export function OrdersPage() {
   return (
     <>
     <title>Orders</title>
+    <Header />
 
       <div className="header">
         <div className="left-section">
